@@ -163,3 +163,5 @@ main[data-theme="light"] .net-bg{opacity:.45}
 .flagship::before{content:'';position:absolute;left:-1px;top:-1px;height:2px;width:0;background:var(--cyan);transition:width .6s cubic-bezier(.2,.7,.2,1)}
 .flagship:hover{transform:translateY(-4px);border-color:var(--cyan)}.flagship:hover::before{width:calc(100% + 2px)}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}.flagship,.project-row::after,.flagship::before{transition:none}}
+
+@media(max-width:700px){.card-top{display:none}}
