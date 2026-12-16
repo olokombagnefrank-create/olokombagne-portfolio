@@ -1,29 +1,35 @@
 # Portfolio — Emmanuel Frank Olokombagne
 
-Portfolio professionnel Next.js, en français, conçu pour un déploiement Vercel.
+Portfolio Next.js — direction artistique « Tech & Business Leader ».
+
+## Stack
+- Next.js 14
+- React 18
+- TypeScript
+- Lucide React
 
 ## Lancer en local
+Prérequis : Node.js LTS.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Puis ouvrir http://localhost:3000.
+Ouvrir http://localhost:3000.
 
-## Déployer sur Vercel
+## Préparer le déploiement
+```bash
+npm run build
+```
 
-1. Décompresser le projet et pousser le dossier dans un dépôt GitHub.
-2. Dans Vercel, importer le dépôt.
-3. Framework : Next.js (détection automatique). Build : `npm run build`.
-4. Déployer. Aucun secret ni variable d'environnement n'est requis.
+Puis pousser les modifications sur GitHub. Vercel détecte automatiquement Next.js lors de l'import du dépôt.
 
-Le CV PDF et le portrait sont dans `public/`. Le bouton de téléchargement pointe vers `/CV_Olokombagne_Emmanuel.pdf`.
+## Images
+Les photographies fournies ont été intégrées dans `public/images/`. Les originaux transmis sont conservés sans retouche destructive. Le portrait principal est `public/images/portrait-executive.jpg`.
 
-## Personnalisation
+## CV
+Le fichier PDF est servi depuis `public/CV_Olokombagne_Emmanuel.pdf`.
 
-- Contenu : `src/app/page.tsx`
-- Design et responsive : `src/app/globals.css`
-- Métadonnées SEO : `src/app/layout.tsx`
-
-Les numéros, coordonnées, diplômes et réalisations présentés sont ceux du CV fourni. Les prototypes CARE N HOPE et DEMTOU sont explicitement qualifiés de prototypes/proposition.
+## Notes
+Les contenus professionnels doivent être relus avant publication. Les photographies sont des documents de contexte ; les légendes restent descriptives et ne prétendent pas attribuer des réalisations non démontrées.
